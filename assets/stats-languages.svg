@@ -26,8 +26,8 @@
     <clipPath id="lang-bar"><rect x="0" y="88" width="384" height="24" rx="12"/></clipPath>
     <g clip-path="url(#lang-bar)">
       <rect class="empty" x="0" y="88" width="384" height="24"/>
-      <rect x="0.0" y="88" width="231.1" height="24" fill="#6E7695"/>
-      <rect x="230.1" y="88" width="52.9" height="24" fill="#BC7766"/>
+      <rect x="0.0" y="88" width="231.2" height="24" fill="#6E7695"/>
+      <rect x="230.2" y="88" width="52.9" height="24" fill="#BC7766"/>
       <rect x="282.0" y="88" width="21.9" height="24" fill="#6E93BC"/>
       <rect x="303.0" y="88" width="20.1" height="24" fill="#BCA354"/>
       <rect x="322.0" y="88" width="17.0" height="24" fill="#BCB57B"/>
