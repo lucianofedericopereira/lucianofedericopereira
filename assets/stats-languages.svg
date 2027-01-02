@@ -26,14 +26,14 @@
     <clipPath id="lang-bar"><rect x="0" y="88" width="384" height="24" rx="12"/></clipPath>
     <g clip-path="url(#lang-bar)">
       <rect class="empty" x="0" y="88" width="384" height="24"/>
-      <rect x="0.0" y="88" width="229.2" height="24" fill="#6E7695"/>
-      <rect x="228.2" y="88" width="52.0" height="24" fill="#BC7766"/>
+      <rect x="0.0" y="88" width="229.1" height="24" fill="#6E7695"/>
+      <rect x="228.1" y="88" width="52.0" height="24" fill="#BC7766"/>
       <rect x="279.2" y="88" width="22.0" height="24" fill="#6E93BC"/>
       <rect x="300.2" y="88" width="19.7" height="24" fill="#BCA354"/>
       <rect x="318.9" y="88" width="17.5" height="24" fill="#BCB57B"/>
-      <rect x="335.5" y="88" width="13.8" height="24" fill="#6788A5"/>
+      <rect x="335.4" y="88" width="13.8" height="24" fill="#6788A5"/>
       <rect x="348.2" y="88" width="10.5" height="24" fill="#76B89A"/>
-      <rect x="357.7" y="88" width="26.3" height="24" fill="#858585"/>
+      <rect x="357.6" y="88" width="26.4" height="24" fill="#858585"/>
     </g>
     <circle cx="8" cy="146" r="8" fill="#6E7695"/>
     <text class="sans primary" x="26" y="152" font-size="16">PHP<tspan class="muted"> 59.4%</tspan></text>
